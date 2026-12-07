@@ -1,0 +1,17 @@
+{
+ "python": "3.11.0",
+ "implementation": "CPython",
+ "build": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+ "gil_enabled": true,
+ "os": "Windows-10-10.0.26300-SP0",
+ "machine": "AMD64",
+ "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+ "logical_cpus": 12,
+ "switch_interval_s": 0.005,
+ "perf_counter_resolution_s": 1e-07,
+ "perf_counter_ns_call_ns": 50.9,
+ "n": 3,
+ "n_w": 2,
+ "n_r": 1,
+ "capacity": 64
+}

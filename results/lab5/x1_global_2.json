@@ -1,0 +1,19 @@
+{
+ "mode": "x1",
+ "sync": "global",
+ "policy": null,
+ "n": 3,
+ "pattern": "wrw",
+ "duration_s": 10.0,
+ "warmup_s": 1.0,
+ "seed": 2,
+ "ops_write": 9829692,
+ "ops_read": 4914846,
+ "X1": 1474453.8,
+ "t_cs_w_ns": 174.17148980863286,
+ "t_cs_r_ns": 94.21092746344443,
+ "pushed": 5256403,
+ "popped": 5256403,
+ "left_in_queue": 0,
+ "run": 2
+}
